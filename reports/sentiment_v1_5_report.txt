@@ -6,25 +6,25 @@ Unique responses: 4
 ------------------------------------------------------------
 Run 1
 --------------------
-The customer message can be classified as "Positive Feedback" or "Customer
-Satisfaction."
+This customer message can be classified as **positive feedback** or
+**satisfaction**.
 ------------------------------------------------------------
 Run 2
 --------------------
-The customer message can be classified as "Positive Feedback" or "Customer
-Satisfaction."
+The customer message can be classified as **positive feedback** or **customer
+satisfaction**.
 ------------------------------------------------------------
 Run 3
 --------------------
-The customer message can be classified as "Positive Feedback" or "Satisfaction."
+This customer message can be classified as **positive feedback** or
+**satisfaction**.
 ------------------------------------------------------------
 Run 4
 --------------------
-This customer message can be classified as "Positive Feedback" or "Customer
-Satisfaction."
+The customer message can be classified as **Positive Feedback** or **Customer
+Satisfaction**.
 ------------------------------------------------------------
 Run 5
 --------------------
-The customer message can be classified as **positive feedback** or **customer
-satisfaction**.
+The customer message can be classified as "Positive Feedback" or "Satisfaction."
 ------------------------------------------------------------

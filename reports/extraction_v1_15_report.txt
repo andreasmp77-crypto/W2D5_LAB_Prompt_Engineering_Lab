@@ -2,37 +2,36 @@
 CONSISTENCY ANALYSIS
 ============================================================
 Total responses: 15
-Unique responses: 10
+Unique responses: 13
 ------------------------------------------------------------
 Run 1
 --------------------
-Here are the extracted details from the customer feedback:  - **Order Number**:
-#12345 - **Order Date**: March 15th - **Delivery Speed**: Fast - **Packaging
+Here is the extracted information from the customer feedback:  - **Order
+Number**: #12345 - **Order Date**: March 15th - **Delivery**: Fast - **Packaging
 Condition**: Damaged
 ------------------------------------------------------------
 Run 2
 --------------------
-Here is the extracted information from the customer feedback:  - **Order
-Number:** #12345 - **Order Date:** March 15th - **Delivery Speed:** Fast -
-**Packaging Condition:** Damaged
+Here is the extracted information from the customer feedback:  - Order Number:
+#12345 - Order Date: March 15th - Delivery: Fast - Packaging Condition: Damaged
 ------------------------------------------------------------
 Run 3
 --------------------
-Here is the extracted information from the customer feedback:  - **Order
-Number:** 12345 - **Order Date:** March 15th - **Delivery:** Fast - **Packaging
-Condition:** Damaged
+Here is the extracted information from the customer feedback:  - Order Number:
+#12345 - Order Date: March 15th - Delivery Speed: Fast - Packaging Condition:
+Damaged
 ------------------------------------------------------------
 Run 4
 --------------------
-Here is the extracted information from the customer feedback:  - **Order
-Number**: #12345 - **Order Date**: March 15th - **Delivery Speed**: Fast -
-**Packaging Condition**: Damaged
+Here is the extracted information from the customer feedback:  - **Order Item**:
+#12345 - **Order Date**: March 15th - **Delivery Speed**: Fast - **Packaging
+Condition**: Damaged
 ------------------------------------------------------------
 Run 5
 --------------------
-Here is the extracted information from the customer feedback:  - **Order
-Number**: #12345 - **Order Date**: March 15th - **Delivery Speed**: Fast -
-**Packaging Condition**: Damaged
+Here are the extracted details from the customer feedback:  - **Order Number:**
+12345 - **Order Date:** March 15th - **Delivery Speed:** Fast - **Packaging
+Condition:** Damaged
 ------------------------------------------------------------
 Run 6
 --------------------
@@ -42,55 +41,55 @@ Number**: #12345 - **Order Date**: March 15th - **Delivery Speed**: Fast -
 ------------------------------------------------------------
 Run 7
 --------------------
-Here is the extracted information from the customer feedback:  - **Item
-Ordered**: #12345 - **Order Date**: March 15th - **Delivery Speed**: Fast -
+Here is the extracted information from the customer feedback:  - **Order
+Number**: #12345 - **Order Date**: March 15th - **Delivery Feedback**: Fast -
 **Packaging Condition**: Damaged
 ------------------------------------------------------------
 Run 8
 --------------------
-Here are the key pieces of information extracted from the customer feedback:  -
-**Order Number**: #12345 - **Order Date**: March 15th - **Delivery Speed**: Fast
-- **Packaging Condition**: Damaged
+Here is the extracted information from the customer feedback:  - **Item
+Ordered:** #12345 - **Order Date:** March 15th - **Delivery Speed:** Fast -
+**Packaging Condition:** Damaged
 ------------------------------------------------------------
 Run 9
 --------------------
-From the customer feedback, the following information can be extracted:  -
-**Item Ordered**: #12345 - **Order Date**: March 15th - **Delivery Speed**: Fast
-- **Packaging Condition**: Damaged
+Here is the extracted information from the customer feedback:  - **Order
+Number**: #12345 - **Order Date**: March 15th - **Delivery Speed**: Fast -
+**Packaging Condition**: Damaged
 ------------------------------------------------------------
 Run 10
 --------------------
 Here is the extracted information from the customer feedback:  - **Order
-Number:** 12345 - **Order Date:** March 15th - **Delivery Speed:** Fast -
-**Packaging Condition:** Damaged
+Number**: #12345 - **Order Date**: March 15th - **Delivery Speed**: Fast -
+**Issue**: Damaged packaging
 ------------------------------------------------------------
 Run 11
 --------------------
 Here’s the extracted information from the customer feedback:  - **Order
-Number:** 12345 - **Order Date:** March 15th - **Delivery:** Fast -
-**Packaging:** Damaged
+Number**: #12345 - **Order Date**: March 15th - **Delivery**: Fast - **Packaging
+Condition**: Damaged
 ------------------------------------------------------------
 Run 12
 --------------------
 Here is the extracted information from the customer feedback:  - **Order
-Number:** 12345 - **Order Date:** March 15th - **Delivery Speed:** Fast -
-**Packaging Condition:** Damaged
+Number**: #12345 - **Order Date**: March 15th - **Delivery Speed**: Fast -
+**Packaging Condition**: Damaged
 ------------------------------------------------------------
 Run 13
 --------------------
 Here is the extracted information from the customer feedback:  - **Item
-Number**: #12345 - **Order Date**: March 15th - **Delivery Speed**: Fast -
+Ordered**: #12345 - **Order Date**: March 15th - **Delivery Speed**: Fast -
 **Packaging Condition**: Damaged
 ------------------------------------------------------------
 Run 14
 --------------------
 Here is the extracted information from the customer feedback:  - **Order
-Number**: #12345 - **Order Date**: March 15th - **Delivery Speed**: Fast -
-**Packaging Condition**: Damaged
+Number:** #12345 - **Order Date:** March 15th - **Delivery Speed:** Fast -
+**Packaging Condition:** Damaged
 ------------------------------------------------------------
 Run 15
 --------------------
 Here is the extracted information from the customer feedback:  - **Order
-Number**: #12345 - **Order Date**: March 15th - **Delivery Speed**: Fast -
-**Packaging Condition**: Damaged
+Number:** 12345 - **Order Date:** March 15th - **Delivery Speed:** Fast -
+**Issue:** Damaged packaging
 ------------------------------------------------------------

@@ -1,0 +1,198 @@
+Extraction v3 (CoT) – No packaging issue (3 runs)
+==================================================
+============================================================
+CONSISTENCY ANALYSIS
+============================================================
+Total responses: 3
+Unique responses: 3
+------------------------------------------------------------
+Run 1
+--------------------
+Step-by-step reasoning:  1. **Order ID**: The email contains the phrase "My
+order #98765," indicating that the order ID is 98765.  2. **Order Date**: The
+email mentions "arrived on April 2nd," which indicates that the order date is
+April 2nd.  3. **Delivery Experience**: The customer states, "The delivery was
+on time," which describes a positive delivery experience.  4. **Packaging
+Condition**: The customer mentions, "the packaging was in perfect condition,"
+indicating that the packaging arrived without any issues.  5. **Issue Summary**:
+There does not appear to be any issue described in the email. The customer seems
+satisfied with the order, as both the delivery and packaging are described
+positively.  Now, I will summarize the extracted information:  - **Order ID**:
+98765 - **Order Date**: April 2nd - **Delivery Experience**: On time -
+**Packaging Condition**: Perfect condition - **Issue Summary**: None  Final
+extracted fields:  - Order ID: 98765 - Order Date: April 2nd - Delivery
+Experience: On time - Packaging Condition: Perfect condition - Issue Summary:
+None
+------------------------------------------------------------
+Run 2
+--------------------
+Reasoning:  1. **Order ID**: The email mentions "My order #98765", which
+indicates that the order ID is 98765.    2. **Order Date**: The email states
+"arrived on April 2nd", which indicates that the order date is April 2nd.  3.
+**Delivery Experience**: The customer describes the delivery experience as "on
+time", which suggests that the delivery went smoothly and was timely.  4.
+**Packaging Condition**: The customer states that "the packaging was in perfect
+condition", indicating that the packaging was undamaged and satisfactory.  5.
+**Issue Summary**: The email does not mention any issues or problems; it seems
+to be a positive communication regarding the order. Therefore, the main issue
+can be summarized as "None".  Final extracted fields: - Order ID: 98765 - Order
+Date: April 2nd - Delivery Experience: On time - Packaging Condition: Perfect
+condition - Issue Summary: None
+------------------------------------------------------------
+Run 3
+--------------------
+Step 1: Identify the order ID. The email mentions "My order #98765", so the
+order ID is 98765.  Step 2: Identify the order date. The email states "arrived
+on April 2nd", indicating that the order date is April 2nd.  Step 3: Describe
+the delivery experience. The customer states, "The delivery was on time." This
+indicates a positive delivery experience.  Step 4: Describe the packaging
+condition. The email notes, "the packaging was in perfect condition." This also
+indicates a positive packaging condition.  Step 5: Summarize the main issue. The
+customer does not mention any issues; in fact, the delivery and packaging are
+described positively. Thus, there is no issue to summarize.  Based on the above
+reasoning, the extracted information is as follows:  - Order ID: 98765 - Order
+Date: April 2nd - Delivery Experience: On time - Packaging Condition: Perfect
+condition - Issue Summary: None
+------------------------------------------------------------
+
+Extraction v3 (CoT) – Missing order ID (3 runs)
+==================================================
+============================================================
+CONSISTENCY ANALYSIS
+============================================================
+Total responses: 3
+Unique responses: 3
+------------------------------------------------------------
+Run 1
+--------------------
+1. **Order ID**: The customer, Chris, states that he does not remember the order
+number. Therefore, there is no order ID provided in the email.  2. **Order
+Date**: The customer mentions that he placed the order last week. However,
+specific dates are not given for when the order was placed, only that it should
+have been delivered by April 5th. Since we do not have exact information on the
+order date, we cannot extract a specific date.  3. **Delivery Experience**:
+Chris indicates that he never received the order. This suggests a negative
+experience with the delivery, as he expected the order to be delivered by a
+certain date but it did not arrive.  4. **Packaging Condition**: The email does
+not mention anything about the packaging condition, as Chris focuses on the fact
+that he did not receive the order.  5. **Issue Summary**: The main issue
+described by Chris is that he placed an order that he has not received, which
+was supposed to be delivered by April 5th.  Based on this reasoning, the
+extracted information is as follows:  - Order ID: None - Order Date: None -
+Delivery Experience: Did not receive the order - Packaging Condition: None -
+Issue Summary: Customer did not receive the order that was supposed to be
+delivered by April 5th.
+------------------------------------------------------------
+Run 2
+--------------------
+Let's analyze the email step by step:  1. **Order ID**: The customer mentions
+that they don't remember the order number. Therefore, there is no order ID
+provided in the email.  2. **Order Date**: The customer states that they placed
+the order "last week," but does not provide a specific date. However, they
+mention it should have been delivered by "April 5th." Since there is no concrete
+date provided for when the order was placed, we can't extract a specific order
+date.  3. **Delivery Experience**: The customer expresses that they "never
+received" their order, indicating a negative delivery experience.  4.
+**Packaging Condition**: The email does not mention anything about the packaging
+condition, so we cannot derive any information regarding this aspect.  5.
+**Issue Summary**: The main issue is that the customer has not received their
+order, which was expected to be delivered by a certain date (April 5th). This
+indicates a problem with the delivery process.  Now, summarizing the extracted
+information:  - Order ID: None - Order Date: None - Delivery Experience: Never
+received the order. - Packaging Condition: None - Issue Summary: The customer
+has not received their order, which should have been delivered by April 5th.
+Final extracted fields:  - Order ID: None - Order Date: None - Delivery
+Experience: Never received the order. - Packaging Condition: None - Issue
+Summary: The customer has not received their order, which should have been
+delivered by April 5th.
+------------------------------------------------------------
+Run 3
+--------------------
+Step 1: Identify the order ID.   The email states, "I don't remember the order
+number," which indicates that the customer does not provide an order ID. Hence,
+we cannot extract an order ID.  Step 2: Look for the order date.   The customer
+mentions, "I placed an order last week," but does not specify an exact date.
+However, they mention that it should have been delivered by "April 5th." Since
+today’s date is not provided, we cannot determine the exact date when the order
+was placed.  Step 3: Analyze the delivery experience.   The customer states,
+"but I never received it," which indicates a negative delivery experience. They
+expected the item to be delivered by a specific date but did not receive it.
+Step 4: Examine the packaging condition.   There is no mention of packaging
+condition in the email. The customer does not provide any information about how
+the item was packaged or if it was damaged.  Step 5: Identify the main issue.
+The main issue described by the customer is that they placed an order that was
+supposed to be delivered by a specific date (April 5th) but did not receive it.
+Final answer:  - Order ID: None - Order Date: None - Delivery Experience:
+Negative (did not receive the order) - Packaging Condition: None - Issue
+Summary: The customer did not receive their order that was expected to be
+delivered by April 5th.
+------------------------------------------------------------
+
+Extraction v3 (CoT) – Multiple dates (3 runs)
+==================================================
+============================================================
+CONSISTENCY ANALYSIS
+============================================================
+Total responses: 3
+Unique responses: 3
+------------------------------------------------------------
+Run 1
+--------------------
+1. **Order ID**: The email does not mention any specific order ID. The customer
+only refers to the order without providing an ID. Therefore, this field is
+"None".  2. **Order Date**: The customer states that they ordered on March 10th.
+This is a clear date mentioned in the email, so we will extract this date.  3.
+**Delivery Experience**: The customer mentions that the order "finally arrived
+on March 25th". The use of "finally" suggests a delay in delivery, indicating
+that the delivery experience was not satisfactory due to the wait time.   4.
+**Packaging Condition**: The customer describes the packaging condition by
+stating that "the box was crushed and the inner packaging was torn". This
+indicates that the packaging was damaged upon arrival.  5. **Issue Summary**:
+The main issue can be summarized as a combination of a delayed delivery (from
+March 10th to March 25th) and the poor condition of the packaging (crushed box
+and torn inner packaging). This indicates dissatisfaction both with the delivery
+timing and the state of the package.  Now, summarizing the extracted
+information:  - Order ID: None - Order Date: March 10th - Delivery Experience:
+The order took a long time to arrive (from March 10th to March 25th). -
+Packaging Condition: The box was crushed and the inner packaging was torn. -
+Issue Summary: Delayed delivery and damaged packaging.
+------------------------------------------------------------
+Run 2
+--------------------
+1. **Order ID**: The email does not provide any specific order ID. It only
+mentions the date of the order, but not an order number. Therefore, I conclude
+that there is no order ID present.  2. **Order Date**: The customer mentions
+that they ordered on March 10th. This is a clear indication of the order date.
+3. **Delivery Experience**: The customer states that the order "finally arrived
+on March 25th." The use of the word "finally" suggests that the delivery
+experience may have been frustrating or delayed. Thus, the delivery experience
+can be characterized as delayed.  4. **Packaging Condition**: The customer
+describes the condition of the package as "the box was crushed and the inner
+packaging was torn." This indicates that the packaging condition was poor upon
+arrival.  5. **Issue Summary**: The main issue is that the order was delivered
+late and the packaging was damaged. This can be summarized as a delay in
+delivery and damaged packaging.  Based on this reasoning, here are the extracted
+fields:  - **Order ID**: None - **Order Date**: March 10th - **Delivery
+Experience**: Delayed - **Packaging Condition**: Box was crushed and inner
+packaging was torn - **Issue Summary**: Delivery was late and packaging was
+damaged.
+------------------------------------------------------------
+Run 3
+--------------------
+Step-by-step reasoning:  1. **Order ID**: The email does not mention any
+specific order ID. Therefore, I conclude there is no order ID provided.    2.
+**Order Date**: The customer mentions that they ordered on March 10th. This date
+is clearly stated in the email.  3. **Delivery Experience**: The customer notes
+that the order "finally arrived on March 25th". This implies that the delivery
+took a while, indicating a negative experience due to the delay.  4. **Packaging
+Condition**: The customer describes the packaging condition by stating that "the
+box was crushed and the inner packaging was torn." This indicates that the
+packaging was in poor condition upon delivery.  5. **Issue Summary**: The main
+issue expressed by the customer relates to the condition of the packaging and
+the delay in delivery. In summary, the customer is dissatisfied because the
+delivery took longer than expected and the packaging was damaged.  Final
+extracted fields: - Order ID: None - Order Date: March 10th - Delivery
+Experience: The order took a long time to arrive. - Packaging Condition: The box
+was crushed and the inner packaging was torn. - Issue Summary: The customer is
+dissatisfied due to the delay in delivery and the damaged packaging.
+------------------------------------------------------------

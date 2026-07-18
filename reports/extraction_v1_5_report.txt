@@ -2,35 +2,35 @@
 CONSISTENCY ANALYSIS
 ============================================================
 Total responses: 5
-Unique responses: 3
+Unique responses: 5
 ------------------------------------------------------------
 Run 1
 --------------------
-Here is the extracted information from the customer feedback:  - **Order
-Number**: #12345 - **Order Date**: March 15th - **Delivery Speed**: Fast -
-**Packaging Condition**: Damaged
+Here are the extracted details from the customer feedback:  - **Item Ordered**:
+#12345 - **Order Date**: March 15th - **Delivery Speed**: Fast - **Packaging
+Condition**: Damaged
 ------------------------------------------------------------
 Run 2
 --------------------
-Here is the extracted information from the customer feedback:  - **Order
-Number**: #12345 - **Order Date**: March 15th - **Delivery Speed**: Fast -
-**Packaging Condition**: Damaged
+Here are the extracted pieces of information from the customer feedback:  -
+Order Number: #12345 - Order Date: March 15th - Delivery Speed: Fast - Packaging
+Condition: Damaged
 ------------------------------------------------------------
 Run 3
 --------------------
-Here is the extracted information from the customer feedback:  - **Order
-Number**: #12345 - **Order Date**: March 15th - **Delivery Speed**: Fast -
-**Packaging Condition**: Damaged
+Here is the extracted information from the customer feedback:  - Order Number:
+#12345 - Order Date: March 15th - Delivery Speed: Fast - Issue: Damaged
+packaging
 ------------------------------------------------------------
 Run 4
 --------------------
 Here is the extracted information from the customer feedback:  - **Order
-number**: #12345 - **Order date**: March 15th - **Delivery speed**: Fast -
-**Packaging condition**: Damaged
+Number:** #12345 - **Order Date:** March 15th - **Delivery Speed:** Fast -
+**Packaging Condition:** Damaged
 ------------------------------------------------------------
 Run 5
 --------------------
 Here is the extracted information from the customer feedback:  - **Order
-Number:** 12345 - **Order Date:** March 15th - **Delivery Speed:** Fast -
-**Packaging Condition:** Damaged
+Number**: #12345 - **Order Date**: March 15th - **Delivery Speed**: Fast -
+**Packaging Condition**: Damaged
 ------------------------------------------------------------

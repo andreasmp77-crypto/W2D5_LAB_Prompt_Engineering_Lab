@@ -1,0 +1,90 @@
+Product v3 (few-shot + structure) – Ergonomic keyboard (3 runs)
+==================================================
+============================================================
+CONSISTENCY ANALYSIS
+============================================================
+Total responses: 3
+Unique responses: 3
+------------------------------------------------------------
+Run 1
+--------------------
+Name: Wireless Ergonomic Keyboard   One-liner: Comfort-focused keyboard designed
+for quiet typing and reduced strain.   Features:   - Quiet keys for a
+distraction-free workspace   - Built-in wrist rest for enhanced comfort during
+long typing sessions   - Wireless connectivity for a clutter-free desk
+environment
+------------------------------------------------------------
+Run 2
+--------------------
+Name: Wireless Ergonomic Keyboard   One-liner: Comfortable wireless keyboard
+designed for quiet typing and optimal wrist support.   Features:   - Quiet keys
+for distraction-free typing   - Built-in wrist rest for enhanced comfort   -
+Wireless connectivity for a clutter-free workspace
+------------------------------------------------------------
+Run 3
+--------------------
+Name: Wireless Ergonomic Keyboard   One-liner: Enhance your typing comfort with
+this quiet, ergonomic keyboard featuring a built-in wrist rest.   Features:   -
+Quiet keys for a distraction-free typing experience   - Ergonomic design to
+reduce wrist strain   - Built-in wrist rest for added support and comfort
+------------------------------------------------------------
+
+Product v3 (few-shot + structure) – Gaming mouse (3 runs)
+==================================================
+============================================================
+CONSISTENCY ANALYSIS
+============================================================
+Total responses: 3
+Unique responses: 3
+------------------------------------------------------------
+Run 1
+--------------------
+Name: Gaming Mouse   One-liner: High-performance gaming mouse designed for
+precision and customization.   Features:   - Adjustable DPI settings for
+tailored sensitivity   - Vibrant RGB lighting for a personalized gaming
+experience   - Programmable buttons for quick access to commands
+------------------------------------------------------------
+Run 2
+--------------------
+Name: Gaming Mouse   One-liner: High-performance gaming mouse designed for
+precision and customization.   Features:   - Adjustable DPI settings for
+tailored sensitivity   - RGB lighting for personalized aesthetics   -
+Programmable buttons for enhanced gameplay control
+------------------------------------------------------------
+Run 3
+--------------------
+Name: Gaming Mouse   One-liner: High-performance gaming mouse designed for
+precision and customization.   Features:   - Adjustable DPI settings for
+tailored sensitivity   - Dynamic RGB lighting for a personalized gaming
+experience   - Programmable buttons for quick access to commands
+------------------------------------------------------------
+
+Product v3 (few-shot + structure) – 144Hz monitor (3 runs)
+==================================================
+============================================================
+CONSISTENCY ANALYSIS
+============================================================
+Total responses: 3
+Unique responses: 3
+------------------------------------------------------------
+Run 1
+--------------------
+Name: 27-inch 144Hz Monitor   One-liner: High-performance monitor with stunning
+visuals and smooth gameplay.   Features:   - IPS panel for vibrant colors and
+wide viewing angles   - 144Hz refresh rate for ultra-smooth motion   - Thin
+bezels for a sleek, modern design
+------------------------------------------------------------
+Run 2
+--------------------
+Name: 27-inch 144Hz Monitor   One-liner: High-performance monitor designed for
+smooth visuals and immersive gaming experiences.   Features:   - 144Hz refresh
+rate for ultra-smooth motion   - IPS panel for vibrant colors and wide viewing
+angles   - Thin bezels for a sleek, modern look
+------------------------------------------------------------
+Run 3
+--------------------
+Name: 27-inch 144Hz Monitor   One-liner: High-performance monitor with stunning
+visuals and smooth gameplay.   Features:   - 144Hz refresh rate for ultra-smooth
+motion   - IPS panel for vibrant colors and wide viewing angles   - Thin bezels
+for a sleek, modern design
+------------------------------------------------------------

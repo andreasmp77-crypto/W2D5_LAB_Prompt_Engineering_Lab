@@ -1,10 +1,10 @@
 Prompt,Run Count,Unique Responses,Repeated Responses,Exact-Match Consistency %,Avg. Word Overlap %,Failure Patterns,Severity
-Data Extraction v1,5,3,2,40.0,100.0,Minor schema drift such as Order Item Number vs Order Number; facts remain mostly stable.,Medium-High
-Data Extraction v1,10,8,2,20.0,94.4,"Field-name drift increases; variations appear in labels, punctuation, and order-number formatting.",Medium-High
-Data Extraction v1,15,10,5,33.3,79.6,Schema instability becomes clearer; label names and packaging/delivery field wording continue to drift.,Medium-High
-Product Description v1,5,5,0,0.0,58.8,"Every output is different; product names, structure, features, and tone all vary.",High
-Product Description v1,10,10,0,0.0,48.1,"Creative drift expands; different product names, feature lists, and marketing structures appear in every run.",High
-Product Description v1,15,15,0,0.0,47.4,"Maximum instability; the model keeps inventing new names, feature claims, compatibility details, and promotional endings.",High
-Sentiment Analysis v1,5,4,1,20.0,96.7,"Wording drift, label variation, and format variation; outputs stay positive but use different phrases.",Medium
-Sentiment Analysis v1,10,8,2,20.0,80.3,"More wording drift appears with additional runs; same positive meaning but more variation in labels, capitalization, and formatting.",Medium
-Sentiment Analysis v1,15,8,7,46.7,92.7,"Still semantically correct, but exact output remains unstable; includes shorter outputs, label substitutions, and formatting inconsistency.",Medium
+Data Extraction v1,5,5,0,0.0,75.5,Minor schema drift such as Order Item Number vs Order Number; facts remain mostly stable.,Medium-High
+Data Extraction v1,10,7,3,30.0,95.2,"Field-name drift increases; variations appear in labels, punctuation, and order-number formatting.",Medium-High
+Data Extraction v1,15,13,2,13.3,90.9,Schema instability becomes clearer; label names and packaging/delivery field wording continue to drift.,Medium-High
+Product Description v1,5,5,0,0.0,52.1,"Every output is different; product names, structure, features, and tone all vary.",High
+Product Description v1,10,10,0,0.0,47.0,"Creative drift expands; different product names, feature lists, and marketing structures appear in every run.",High
+Product Description v1,15,15,0,0.0,48.3,"Maximum instability; the model keeps inventing new names, feature claims, compatibility details, and promotional endings.",High
+Sentiment Analysis v1,5,4,1,20.0,90.0,"Wording drift, label variation, and format variation; outputs stay positive but use different phrases.",Medium
+Sentiment Analysis v1,10,9,1,10.0,76.6,"More wording drift appears with additional runs; same positive meaning but more variation in labels, capitalization, and formatting.",Medium
+Sentiment Analysis v1,15,8,7,46.7,94.2,"Still semantically correct, but exact output remains unstable; includes shorter outputs, label substitutions, and formatting inconsistency.",Medium
