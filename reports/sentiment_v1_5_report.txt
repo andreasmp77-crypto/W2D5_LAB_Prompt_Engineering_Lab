@@ -1,0 +1,30 @@
+============================================================
+CONSISTENCY ANALYSIS
+============================================================
+Total responses: 5
+Unique responses: 4
+------------------------------------------------------------
+Run 1
+--------------------
+The customer message can be classified as "Positive Feedback" or "Customer
+Satisfaction."
+------------------------------------------------------------
+Run 2
+--------------------
+The customer message can be classified as "Positive Feedback" or "Customer
+Satisfaction."
+------------------------------------------------------------
+Run 3
+--------------------
+The customer message can be classified as "Positive Feedback" or "Satisfaction."
+------------------------------------------------------------
+Run 4
+--------------------
+This customer message can be classified as "Positive Feedback" or "Customer
+Satisfaction."
+------------------------------------------------------------
+Run 5
+--------------------
+The customer message can be classified as **positive feedback** or **customer
+satisfaction**.
+------------------------------------------------------------
